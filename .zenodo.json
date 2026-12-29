@@ -1,0 +1,39 @@
+{
+  "title": "Mapocho: qué pasó y con qué datos se decidió. Línea de tiempo y catálogo de fuentes",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-29",
+  "language": "spa",
+  "access_right": "open",
+  "license": "cc-by-sa-4.0",
+  "description": "Línea de tiempo y catálogo de fuentes sobre los vertimientos de la mina Los Bronces al río Mapocho (Chile) desde noviembre de 2026: hechos en el río, decisiones del Estado, pedidos de datos y dichos de autoridades, cada uno con su fuente.",
+  "keywords": [
+    "río Mapocho",
+    "Los Bronces",
+    "calidad del agua",
+    "transparencia",
+    "datos abiertos",
+    "Chile"
+  ],
+  "creators": [
+    {
+      "name": "Berger, Juan José",
+      "affiliation": "Fundación Data Pública"
+    },
+    {
+      "name": "Fischer, Valentina",
+      "affiliation": "Fundación Data Pública"
+    },
+    {
+      "name": "Vallejos Gesell, Matías",
+      "affiliation": "Fundación Data Pública"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://fundaciondatapublica.org/mapocho/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

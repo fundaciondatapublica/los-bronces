@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Si usas estos datos, cítalos así."
+type: dataset
+title: "Mapocho: qué pasó y con qué datos se decidió. Línea de tiempo y catálogo de fuentes"
+version: "1.0.0"
+date-released: 2026-12-29
+license: CC-BY-SA-4.0
+url: "https://fundaciondatapublica.org/mapocho/"
+repository-code: "https://github.com/fundaciondatapublica/los-bronces"
+authors:
+  - family-names: "Berger"
+    given-names: "Juan José"
+    affiliation: "Fundación Data Pública"
+  - family-names: "Fischer"
+    given-names: "Valentina"
+    affiliation: "Fundación Data Pública"
+  - family-names: "Vallejos Gesell"
+    given-names: "Matías"
+    affiliation: "Fundación Data Pública"
+keywords:
+  - "río Mapocho"
+  - "Los Bronces"
+  - "calidad del agua"
+  - "transparencia"
+  - "datos abiertos"
+  - "Chile"

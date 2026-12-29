@@ -460,8 +460,8 @@
    }
   },
   {
-   "name": "decisiones",
-   "path": "linea-de-tiempo/decisiones.csv",
+   "name": "linea",
+   "path": "linea-de-tiempo/linea.csv",
    "schema": {
     "fields": [
      {
@@ -473,19 +473,23 @@
       "type": "string"
      },
      {
-      "name": "decision",
+      "name": "tipo",
       "type": "string"
      },
      {
-      "name": "organismo",
+      "name": "actor",
       "type": "string"
      },
      {
-      "name": "datos_que_cita",
+      "name": "titulo",
       "type": "string"
      },
      {
-      "name": "datos_publicados",
+      "name": "detalle",
+      "type": "string"
+     },
+     {
+      "name": "datos_o_respuesta",
       "type": "string"
      },
      {
@@ -497,65 +501,7 @@
       "type": "string"
      },
      {
-      "name": "tramite",
-      "type": "string"
-     },
-     {
-      "name": "cotejado",
-      "type": "string"
-     }
-    ],
-    "primaryKey": "id",
-    "foreignKeys": [
-     {
-      "fields": "tramite",
-      "reference": {
-       "resource": "tramites",
-       "fields": "id"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "name": "hitos",
-   "path": "linea-de-tiempo/hitos.csv",
-   "schema": {
-    "fields": [
-     {
-      "name": "id",
-      "type": "string"
-     },
-     {
-      "name": "fecha",
-      "type": "string"
-     },
-     {
-      "name": "fecha_detalle",
-      "type": "string"
-     },
-     {
-      "name": "que_paso",
-      "type": "string"
-     },
-     {
-      "name": "cifra",
-      "type": "string"
-     },
-     {
-      "name": "quien_lo_afirma",
-      "type": "string"
-     },
-     {
-      "name": "enlaces",
-      "type": "string"
-     },
-     {
-      "name": "respaldo",
-      "type": "string"
-     },
-     {
-      "name": "cotejado",
+      "name": "fecha_de_la_nota",
       "type": "string"
      }
     ],
@@ -563,97 +509,40 @@
    }
   },
   {
-   "name": "pedidos",
-   "path": "linea-de-tiempo/pedidos.csv",
+   "name": "manganeso-los-almendros",
+   "path": "datos/manganeso-los-almendros.csv",
    "schema": {
     "fields": [
-     {
-      "name": "id",
-      "type": "string"
-     },
      {
       "name": "fecha",
       "type": "string"
      },
      {
-      "name": "fecha_aproximada",
+      "name": "muestra",
       "type": "string"
      },
      {
-      "name": "quien_pide",
+      "name": "institucion",
       "type": "string"
      },
      {
-      "name": "a_quien",
+      "name": "valor_mg_l",
       "type": "string"
      },
      {
-      "name": "que_pide",
+      "name": "estado",
       "type": "string"
      },
      {
-      "name": "via",
+      "name": "limite_cuantificacion_mg_l",
       "type": "string"
      },
      {
-      "name": "respuesta",
-      "type": "string"
-     },
-     {
-      "name": "enlace",
-      "type": "string"
-     },
-     {
-      "name": "respaldo",
-      "type": "string"
-     },
-     {
-      "name": "cotejado",
+      "name": "norma_riego_mg_l",
       "type": "string"
      }
     ],
-    "primaryKey": "id"
-   }
-  },
-  {
-   "name": "dichos",
-   "path": "linea-de-tiempo/dichos.csv",
-   "schema": {
-    "fields": [
-     {
-      "name": "id",
-      "type": "string"
-     },
-     {
-      "name": "fecha",
-      "type": "string"
-     },
-     {
-      "name": "fecha_aproximada",
-      "type": "string"
-     },
-     {
-      "name": "quien",
-      "type": "string"
-     },
-     {
-      "name": "cita",
-      "type": "string"
-     },
-     {
-      "name": "medio",
-      "type": "string"
-     },
-     {
-      "name": "enlace",
-      "type": "string"
-     },
-     {
-      "name": "cotejado",
-      "type": "string"
-     }
-    ],
-    "primaryKey": "id"
+    "primaryKey": "muestra"
    }
   }
  ]
