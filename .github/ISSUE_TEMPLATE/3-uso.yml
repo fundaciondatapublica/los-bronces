@@ -1,0 +1,19 @@
+name: Contar un uso o pedir una mejora
+description: Usaste los datos, o te falta algo para poder usarlos.
+title: "Uso: "
+body:
+  - type: markdown
+    attributes:
+      value: "Lo que escribas aquí es público. No incluyas datos personales ni información de salud."
+  - type: textarea
+    id: uso
+    attributes:
+      label: "¿Qué hiciste o qué necesitas hacer con los datos?"
+    validations:
+      required: true
+  - type: input
+    id: enlace
+    attributes:
+      label: "Enlace a tu trabajo"
+    validations:
+      required: false

@@ -1,0 +1,27 @@
+name: Corregir un dato
+description: Un hecho, una fecha, una cifra o un enlace tiene un error.
+title: "Corrección: "
+body:
+  - type: markdown
+    attributes:
+      value: "Lo que escribas aquí es público. No incluyas datos personales ni información de salud."
+  - type: input
+    id: id
+    attributes:
+      label: "Identificador"
+      description: "Por ejemplo, L-034 o LB-012."
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: "¿Qué está mal y cómo debería decir?"
+    validations:
+      required: true
+  - type: input
+    id: fuente
+    attributes:
+      label: "Enlace que lo respalda"
+      description: "Si puedes, un documento oficial."
+    validations:
+      required: true

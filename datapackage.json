@@ -1,6 +1,6 @@
 {
  "name": "los-bronces",
- "title": "Los Bronces: catálogo y seguimiento",
+ "title": "Los Bronces en el Mapocho: qué pasó y con qué datos se decidió. Línea de tiempo y catálogo de fuentes",
  "licenses": [
   {
    "name": "CC-BY-SA-4.0"
@@ -14,47 +14,58 @@
     "fields": [
      {
       "name": "id",
-      "type": "string"
+      "type": "string",
+      "description": "Identificador permanente (LB-001). No se reutiliza"
      },
      {
       "name": "tema",
-      "type": "string"
+      "type": "string",
+      "description": "Causa, agua, salud, ecosistemas, economía y comunidades, o antecedentes"
      },
      {
       "name": "tipo",
-      "type": "string"
+      "type": "string",
+      "description": "Oficial, empresa, prensa o iniciativa independiente"
      },
      {
       "name": "institucion",
-      "type": "string"
+      "type": "string",
+      "description": "Quién publica el documento"
      },
      {
       "name": "titulo",
-      "type": "string"
+      "type": "string",
+      "description": "De qué trata, en palabras de la fundación. No siempre es el título original"
      },
      {
       "name": "fecha",
-      "type": "string"
+      "type": "string",
+      "description": "La del documento. Vacía si no aparece o no la confirmamos"
      },
      {
       "name": "formato",
-      "type": "string"
+      "type": "string",
+      "description": "Web, PDF, planilla u otro"
      },
      {
       "name": "enlace",
-      "type": "string"
+      "type": "string",
+      "description": "Dirección del documento"
      },
      {
       "name": "estado_enlace",
-      "type": "string"
+      "type": "string",
+      "description": "Si la página respondió al comprobarla"
      },
      {
       "name": "comprobado",
-      "type": "string"
+      "type": "string",
+      "description": "Fecha de esa comprobación"
      },
      {
       "name": "nota",
-      "type": "string"
+      "type": "string",
+      "description": "Aclaraciones"
      }
     ],
     "primaryKey": "id"
@@ -67,31 +78,38 @@
     "fields": [
      {
       "name": "expediente",
-      "type": "string"
+      "type": "string",
+      "description": "Expediente de la SMA (por ejemplo, D-310-2026)"
      },
      {
       "name": "numero",
-      "type": "string"
+      "type": "string",
+      "description": "Número del documento dentro del expediente"
      },
      {
       "name": "documento",
-      "type": "string"
+      "type": "string",
+      "description": "Título del documento, con las personas citadas reemplazadas por su función"
      },
      {
       "name": "tipo",
-      "type": "string"
+      "type": "string",
+      "description": "Clase de documento"
      },
      {
       "name": "fecha",
-      "type": "string"
+      "type": "string",
+      "description": "Fecha del documento"
      },
      {
       "name": "enlace",
-      "type": "string"
+      "type": "string",
+      "description": "Descarga directa"
      },
      {
       "name": "indice_consultado",
-      "type": "string"
+      "type": "string",
+      "description": "Fecha en que se leyó el índice"
      }
     ],
     "primaryKey": "enlace"
@@ -104,31 +122,38 @@
     "fields": [
      {
       "name": "id",
-      "type": "string"
+      "type": "string",
+      "description": "Identificador permanente (B-01)"
      },
      {
       "name": "tema",
-      "type": "string"
+      "type": "string",
+      "description": "El mismo tema que en fuentes"
      },
      {
       "name": "que_falta",
-      "type": "string"
+      "type": "string",
+      "description": "El dato o documento que buscamos"
      },
      {
       "name": "organismo",
-      "type": "string"
+      "type": "string",
+      "description": "Quién podría tenerlo"
      },
      {
       "name": "tramite",
-      "type": "string"
+      "type": "string",
+      "description": "Trámite relacionado, si existe"
      },
      {
       "name": "estado",
-      "type": "string"
+      "type": "string",
+      "description": "Abierta, En parte o Encontrada"
      },
      {
       "name": "revisado",
-      "type": "string"
+      "type": "string",
+      "description": "Última revisión"
      }
     ],
     "primaryKey": "id",
@@ -150,55 +175,68 @@
     "fields": [
      {
       "name": "id",
-      "type": "string"
+      "type": "string",
+      "description": "Identificador permanente (T-01)"
      },
      {
       "name": "tramite",
-      "type": "string"
+      "type": "string",
+      "description": "Nombre del procedimiento o causa"
      },
      {
       "name": "organismo",
-      "type": "string"
+      "type": "string",
+      "description": "Quién lo lleva"
      },
      {
       "name": "inicio",
-      "type": "string"
+      "type": "string",
+      "description": "Fecha de inicio"
      },
      {
       "name": "estado",
-      "type": "string"
+      "type": "string",
+      "description": "En qué va"
      },
      {
       "name": "fecha_ultimo",
-      "type": "string"
+      "type": "string",
+      "description": "Fecha del último movimiento"
      },
      {
       "name": "ultimo_movimiento",
-      "type": "string"
+      "type": "string",
+      "description": "Qué pasó en esa fecha"
      },
      {
       "name": "proximo_hito",
-      "type": "string"
+      "type": "string",
+      "description": "Qué viene"
      },
      {
       "name": "fecha_proximo",
-      "type": "string"
+      "type": "string",
+      "description": "Fecha de lo que viene"
      },
      {
       "name": "respaldo",
-      "type": "string"
+      "type": "string",
+      "description": "Si la fuente es oficial o de prensa"
      },
      {
       "name": "enlace",
-      "type": "string"
+      "type": "string",
+      "description": "Dirección de la fuente"
      },
      {
       "name": "nota",
-      "type": "string"
+      "type": "string",
+      "description": "Aclaraciones"
      },
      {
       "name": "revisado",
-      "type": "string"
+      "type": "string",
+      "description": "Última revisión"
      }
     ],
     "primaryKey": "id"
@@ -211,19 +249,23 @@
     "fields": [
      {
       "name": "fecha",
-      "type": "string"
+      "type": "string",
+      "description": "Día del movimiento"
      },
      {
       "name": "tramite",
-      "type": "string"
+      "type": "string",
+      "description": "Trámite al que pertenece"
      },
      {
       "name": "que_paso",
-      "type": "string"
+      "type": "string",
+      "description": "Qué pasó"
      },
      {
       "name": "enlace",
-      "type": "string"
+      "type": "string",
+      "description": "Dirección de la fuente"
      }
     ],
     "foreignKeys": [
@@ -244,59 +286,73 @@
     "fields": [
      {
       "name": "id",
-      "type": "string"
+      "type": "string",
+      "description": "Identificador permanente (C-01)"
      },
      {
       "name": "boletin",
-      "type": "string"
+      "type": "string",
+      "description": "Número de boletín"
      },
      {
       "name": "proyecto",
-      "type": "string"
+      "type": "string",
+      "description": "De qué trata"
      },
      {
       "name": "camara_origen",
-      "type": "string"
+      "type": "string",
+      "description": "Dónde ingresó"
      },
      {
       "name": "ingreso",
-      "type": "string"
+      "type": "string",
+      "description": "Fecha de ingreso"
      },
      {
       "name": "estado",
-      "type": "string"
+      "type": "string",
+      "description": "En qué va"
      },
      {
       "name": "proximo_hito",
-      "type": "string"
+      "type": "string",
+      "description": "Qué viene"
      },
      {
       "name": "fecha_proximo",
-      "type": "string"
+      "type": "string",
+      "description": "Fecha de lo que viene"
      },
      {
       "name": "relacion",
-      "type": "string"
+      "type": "string",
+      "description": "Cómo se relaciona con el caso"
      },
      {
       "name": "ultima_votacion",
-      "type": "string"
+      "type": "string",
+      "description": "Resultado de la última votación"
      },
      {
       "name": "respaldo_estado",
-      "type": "string"
+      "type": "string",
+      "description": "Si el estado viene de fuente oficial o de prensa"
      },
      {
       "name": "enlace",
-      "type": "string"
+      "type": "string",
+      "description": "Dirección del proyecto"
      },
      {
       "name": "enlace_estado",
-      "type": "string"
+      "type": "string",
+      "description": "Dirección de la fuente del estado"
      },
      {
       "name": "revisado",
-      "type": "string"
+      "type": "string",
+      "description": "Última revisión"
      }
     ],
     "primaryKey": "id"
@@ -309,47 +365,58 @@
     "fields": [
      {
       "name": "id",
-      "type": "string"
+      "type": "string",
+      "description": "Identificador permanente"
      },
      {
       "name": "organismo",
-      "type": "string"
+      "type": "string",
+      "description": "A quién se pide"
      },
      {
       "name": "que_se_pide",
-      "type": "string"
+      "type": "string",
+      "description": "Información solicitada"
      },
      {
       "name": "brecha",
-      "type": "string"
+      "type": "string",
+      "description": "Brecha que busca cerrar"
      },
      {
       "name": "fecha_ingreso",
-      "type": "string"
+      "type": "string",
+      "description": "Fecha de ingreso"
      },
      {
       "name": "folio",
-      "type": "string"
+      "type": "string",
+      "description": "Número que asigna el organismo"
      },
      {
       "name": "vence",
-      "type": "string"
+      "type": "string",
+      "description": "Plazo de respuesta"
      },
      {
       "name": "prorroga",
-      "type": "string"
+      "type": "string",
+      "description": "Si el organismo amplió el plazo"
      },
      {
       "name": "respuesta_fecha",
-      "type": "string"
+      "type": "string",
+      "description": "Fecha de la respuesta"
      },
      {
       "name": "resultado",
-      "type": "string"
+      "type": "string",
+      "description": "Qué respondió"
      },
      {
       "name": "enlace_respuesta",
-      "type": "string"
+      "type": "string",
+      "description": "Dirección de la respuesta"
      }
     ],
     "primaryKey": "id",
@@ -371,43 +438,53 @@
     "fields": [
      {
       "name": "id",
-      "type": "string"
+      "type": "string",
+      "description": "Identificador permanente (O-01)"
      },
      {
       "name": "tramite",
-      "type": "string"
+      "type": "string",
+      "description": "Trámite del que nace"
      },
      {
       "name": "quien_ordena",
-      "type": "string"
+      "type": "string",
+      "description": "Autoridad que la ordenó"
      },
      {
       "name": "que_debe_hacer_la_empresa",
-      "type": "string"
+      "type": "string",
+      "description": "Qué se ordenó"
      },
      {
       "name": "plazo",
-      "type": "string"
+      "type": "string",
+      "description": "Plazo, como está escrito"
      },
      {
       "name": "vence",
-      "type": "string"
+      "type": "string",
+      "description": "Fecha de vencimiento. No quiere decir que se haya incumplido"
      },
      {
       "name": "calculo_propio",
-      "type": "string"
+      "type": "string",
+      "description": "«Sí» si la fecha la calculó la fundación"
      },
      {
       "name": "cumplimiento",
-      "type": "string"
+      "type": "string",
+      "description": "Qué se sabe de su cumplimiento"
      },
      {
       "name": "enlace",
-      "type": "string"
+      "type": "string",
+      "description": "Dirección de la fuente"
      },
      {
       "name": "revisado",
-      "type": "string"
+      "type": "string",
+      "description": "Última revisión"
      }
     ],
     "primaryKey": "id",
@@ -429,31 +506,38 @@
     "fields": [
      {
       "name": "id",
-      "type": "string"
+      "type": "string",
+      "description": "Identificador permanente (U-01)"
      },
      {
       "name": "quien",
-      "type": "string"
+      "type": "string",
+      "description": "Público"
      },
      {
       "name": "que_necesita_decidir_o_hacer",
-      "type": "string"
+      "type": "string",
+      "description": "Qué decisión o tarea enfrenta"
      },
      {
       "name": "pregunta",
-      "type": "string"
+      "type": "string",
+      "description": "Pregunta que se haría"
      },
      {
       "name": "tablas",
-      "type": "string"
+      "type": "string",
+      "description": "Tablas que le sirven"
      },
      {
       "name": "que_puede_aportar",
-      "type": "string"
+      "type": "string",
+      "description": "Qué podría aportar"
      },
      {
       "name": "validado",
-      "type": "string"
+      "type": "string",
+      "description": "Si se conversó con ese público"
      }
     ],
     "primaryKey": "id"
@@ -466,43 +550,53 @@
     "fields": [
      {
       "name": "id",
-      "type": "string"
+      "type": "string",
+      "description": "Identificador permanente (L-001). No se reutiliza"
      },
      {
       "name": "fecha",
-      "type": "string"
+      "type": "string",
+      "description": "Día del hecho"
      },
      {
       "name": "tipo",
-      "type": "string"
+      "type": "string",
+      "description": "Río, Decisión, Justicia y política, Pedido de datos o Dicho"
      },
      {
       "name": "actor",
-      "type": "string"
+      "type": "string",
+      "description": "Quién actuó, según su lugar en el Estado o fuera de él"
      },
      {
       "name": "titulo",
-      "type": "string"
+      "type": "string",
+      "description": "El hecho en una frase"
      },
      {
       "name": "detalle",
-      "type": "string"
+      "type": "string",
+      "description": "Contexto. En los dichos, la cita textual"
      },
      {
       "name": "datos_o_respuesta",
-      "type": "string"
+      "type": "string",
+      "description": "En decisiones, si encontramos el respaldo; en pedidos, si hubo respuesta; en dichos, el medio"
      },
      {
       "name": "enlace",
-      "type": "string"
+      "type": "string",
+      "description": "Dirección de la fuente"
      },
      {
       "name": "respaldo",
-      "type": "string"
+      "type": "string",
+      "description": "Oficial, de prensa o de la empresa"
      },
      {
       "name": "fecha_de_la_nota",
-      "type": "string"
+      "type": "string",
+      "description": "«Sí» si la fecha es la de publicación y no la del hecho"
      }
     ],
     "primaryKey": "id"
@@ -515,35 +609,43 @@
     "fields": [
      {
       "name": "fecha",
-      "type": "string"
+      "type": "string",
+      "description": "Día de la muestra"
      },
      {
       "name": "muestra",
-      "type": "string"
+      "type": "string",
+      "description": "Código de la muestra"
      },
      {
       "name": "institucion",
-      "type": "string"
+      "type": "string",
+      "description": "Quién la tomó"
      },
      {
       "name": "valor_mg_l",
-      "type": "string"
+      "type": "number",
+      "description": "Manganeso, en miligramos por litro"
      },
      {
       "name": "estado",
-      "type": "string"
+      "type": "string",
+      "description": "Si el laboratorio pudo cuantificarlo"
      },
      {
       "name": "limite_cuantificacion_mg_l",
-      "type": "string"
+      "type": "number",
+      "description": "Mínimo que el laboratorio puede cuantificar"
      },
      {
       "name": "norma_riego_mg_l",
-      "type": "string"
+      "type": "number",
+      "description": "Norma de riego: 0,2"
      }
     ],
     "primaryKey": "muestra"
    }
   }
- ]
+ ],
+ "version": "1.0.2"
 }

@@ -9,17 +9,11 @@
 - Comunicados de la empresa, rotulados como su versión.
 - Prensa, solo cuando orienta hacia un hecho o un documento que no encontramos en su origen.
 
-No se incluyen testimonios, columnas de opinión ni declaraciones políticas. Los testimonios quedan para otra etapa, con consentimiento y resguardo de datos personales.
+No se incluyen testimonios ni columnas de opinión. La línea de tiempo sí incluye dichos textuales de quienes ejercen un cargo público, de cualquier sector. Los testimonios quedan para otra etapa, con consentimiento y resguardo de datos personales.
 
-## Columnas de `fuentes.csv`
+## Columnas
 
-| Columna | Significado |
-|---|---|
-| `tema` | Causa, agua, salud, ecosistemas, economía y comunidades, o antecedentes |
-| `tipo` | Oficial, empresa, prensa o iniciativa independiente |
-| `fecha` | La del documento. Vacía si la página no la muestra o no la confirmamos |
-| `estado_enlace` | Si la página respondió al comprobarla |
-| `comprobado` | Fecha de esa comprobación |
+El [diccionario](DICCIONARIO.md) explica cada columna de las 11 tablas.
 
 ## De dónde salió
 

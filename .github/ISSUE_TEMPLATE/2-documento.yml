@@ -1,0 +1,28 @@
+name: Aportar un documento
+description: Conoces un documento público que falta, o encontraste una de las brechas.
+title: "Documento: "
+body:
+  - type: markdown
+    attributes:
+      value: "Lo que escribas aquí es público. No incluyas datos personales ni información de salud."
+  - type: input
+    id: enlace
+    attributes:
+      label: "Enlace al documento"
+      description: "Debe poder abrirlo cualquier persona. No subas archivos."
+    validations:
+      required: true
+  - type: textarea
+    id: que
+    attributes:
+      label: "¿Qué es y quién lo publicó?"
+      description: "Con su fecha, si la conoces."
+    validations:
+      required: true
+  - type: input
+    id: brecha
+    attributes:
+      label: "Brecha que ayuda a cerrar"
+      description: "Por ejemplo, B-05. Déjalo vacío si no calza con ninguna."
+    validations:
+      required: false

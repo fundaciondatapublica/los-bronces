@@ -16,15 +16,32 @@ Reunimos la información disponible sobre los vertimientos de la faena Los Bronc
 | [tramites/](tramites/README.md) | Cómo avanza cada investigación, sanción y causa, con sus próximas fechas |
 | [modelo/](modelo/README.md) | Cómo se conectan los datos y a quién le sirven |
 | [catalogo/brechas.md](catalogo/brechas.md) | Lo que no encontramos o no pudimos confirmar |
-| [METODO.md](METODO.md) | Cómo se construyó y qué significa cada columna |
+| [datos/manganeso-los-almendros.csv](datos/manganeso-los-almendros.csv) | Manganeso en el Mapocho, en Los Almendros, desde 1995: 83 muestras |
+| [DICCIONARIO.md](DICCIONARIO.md) | Qué significa cada columna |
+| [METODO.md](METODO.md) | Cómo se construyó y cuáles son sus límites |
 
 ## Cómo leerlo
 
 Un enlace comprobado significa que la página respondió en la fecha indicada. No significa que la fundación confirme lo que dice el documento. Los cargos, querellas y demandas son procedimientos en curso, no condenas.
 
-## Cómo corregir
+## Trabaja con estos datos
 
-Por ahora los aportes los reúne el equipo de la fundación. Si ves un error, abre un *issue* con el identificador de la fuente (por ejemplo, `LB-012`). No publiques ahí datos personales ni información de salud.
+Descarga el archivo que necesites o ábrelo directo desde su enlace. Por ejemplo, en Python:
+
+```python
+import pandas as pd
+base = "https://raw.githubusercontent.com/fundaciondatapublica/los-bronces/main/"
+linea = pd.read_csv(base + "linea-de-tiempo/linea.csv")
+linea[linea["tipo"] == "Decisión"][["fecha", "titulo", "datos_o_respuesta"]]
+```
+
+En una planilla de cálculo, importa el CSV con codificación UTF-8 y coma como separador.
+
+## Ayúdanos a mejorarlos
+
+Puedes corregir un dato, aportar un documento o ayudar a encontrar lo que falta. Empieza por la [guía para colaborar](CONTRIBUTING.md). Si no usas GitHub, escribe a fundaciondatapublica@proton.me.
+
+No publiques datos personales ni información de salud.
 
 ## Licencia
 

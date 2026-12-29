@@ -1,5 +1,15 @@
 # Cambios
 
+## 1.0.2, sin publicar
+
+- L-005: precisa que la SMA describe descargas de solución ácida y neutralizada, no solo neutralizada.
+- L-081: suma los 17 derrames que cuenta la resolución de la SMA.
+- L-064: atribuye a Sernageomin el motivo de la clausura.
+- Tres títulos de prensa del catálogo quedan en lenguaje neutro.
+- El método aclara que la línea de tiempo incluye dichos de autoridades.
+- Se actualiza el resumen de trámites, que había quedado atrás de su tabla.
+- Se suman el diccionario de datos, la guía para colaborar y los formularios.
+
 ## 1.0.1, 29-12-2026
 
 - L-004: el título atribuye al CDE la demora en el aviso a Aguas Andinas. Antes lo daba como un hecho.
