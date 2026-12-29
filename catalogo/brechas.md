@@ -1,5 +1,7 @@
 # Qué falta
 
+La lista para seguir su avance está en [brechas.csv](brechas.csv).
+
 Al 29 de diciembre de 2026. «No lo encontramos» quiere decir eso: puede existir y no estar a la vista.
 
 ## Agua

@@ -1,0 +1,463 @@
+{
+ "name": "los-bronces",
+ "title": "Los Bronces: catálogo y seguimiento",
+ "licenses": [
+  {
+   "name": "CC-BY-SA-4.0"
+  }
+ ],
+ "resources": [
+  {
+   "name": "fuentes",
+   "path": "catalogo/fuentes.csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "tema",
+      "type": "string"
+     },
+     {
+      "name": "tipo",
+      "type": "string"
+     },
+     {
+      "name": "institucion",
+      "type": "string"
+     },
+     {
+      "name": "titulo",
+      "type": "string"
+     },
+     {
+      "name": "fecha",
+      "type": "string"
+     },
+     {
+      "name": "formato",
+      "type": "string"
+     },
+     {
+      "name": "enlace",
+      "type": "string"
+     },
+     {
+      "name": "estado_enlace",
+      "type": "string"
+     },
+     {
+      "name": "comprobado",
+      "type": "string"
+     },
+     {
+      "name": "nota",
+      "type": "string"
+     }
+    ],
+    "primaryKey": "id"
+   }
+  },
+  {
+   "name": "expedientes-sma",
+   "path": "catalogo/expedientes-sma.csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "expediente",
+      "type": "string"
+     },
+     {
+      "name": "numero",
+      "type": "string"
+     },
+     {
+      "name": "documento",
+      "type": "string"
+     },
+     {
+      "name": "tipo",
+      "type": "string"
+     },
+     {
+      "name": "fecha",
+      "type": "string"
+     },
+     {
+      "name": "enlace",
+      "type": "string"
+     },
+     {
+      "name": "indice_consultado",
+      "type": "string"
+     }
+    ],
+    "primaryKey": "enlace"
+   }
+  },
+  {
+   "name": "brechas",
+   "path": "catalogo/brechas.csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "tema",
+      "type": "string"
+     },
+     {
+      "name": "que_falta",
+      "type": "string"
+     },
+     {
+      "name": "organismo",
+      "type": "string"
+     },
+     {
+      "name": "tramite",
+      "type": "string"
+     },
+     {
+      "name": "estado",
+      "type": "string"
+     },
+     {
+      "name": "revisado",
+      "type": "string"
+     }
+    ],
+    "primaryKey": "id",
+    "foreignKeys": [
+     {
+      "fields": "tramite",
+      "reference": {
+       "resource": "tramites",
+       "fields": "id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "tramites",
+   "path": "tramites/tramites.csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "tramite",
+      "type": "string"
+     },
+     {
+      "name": "organismo",
+      "type": "string"
+     },
+     {
+      "name": "inicio",
+      "type": "string"
+     },
+     {
+      "name": "estado",
+      "type": "string"
+     },
+     {
+      "name": "fecha_ultimo",
+      "type": "string"
+     },
+     {
+      "name": "ultimo_movimiento",
+      "type": "string"
+     },
+     {
+      "name": "proximo_hito",
+      "type": "string"
+     },
+     {
+      "name": "fecha_proximo",
+      "type": "string"
+     },
+     {
+      "name": "respaldo",
+      "type": "string"
+     },
+     {
+      "name": "enlace",
+      "type": "string"
+     },
+     {
+      "name": "nota",
+      "type": "string"
+     },
+     {
+      "name": "revisado",
+      "type": "string"
+     }
+    ],
+    "primaryKey": "id"
+   }
+  },
+  {
+   "name": "bitacora",
+   "path": "tramites/bitacora.csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "fecha",
+      "type": "string"
+     },
+     {
+      "name": "tramite",
+      "type": "string"
+     },
+     {
+      "name": "que_paso",
+      "type": "string"
+     },
+     {
+      "name": "enlace",
+      "type": "string"
+     }
+    ],
+    "foreignKeys": [
+     {
+      "fields": "tramite",
+      "reference": {
+       "resource": "tramites",
+       "fields": "id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "congreso",
+   "path": "tramites/congreso.csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "boletin",
+      "type": "string"
+     },
+     {
+      "name": "proyecto",
+      "type": "string"
+     },
+     {
+      "name": "camara_origen",
+      "type": "string"
+     },
+     {
+      "name": "ingreso",
+      "type": "string"
+     },
+     {
+      "name": "estado",
+      "type": "string"
+     },
+     {
+      "name": "proximo_hito",
+      "type": "string"
+     },
+     {
+      "name": "fecha_proximo",
+      "type": "string"
+     },
+     {
+      "name": "relacion",
+      "type": "string"
+     },
+     {
+      "name": "ultima_votacion",
+      "type": "string"
+     },
+     {
+      "name": "respaldo_estado",
+      "type": "string"
+     },
+     {
+      "name": "enlace",
+      "type": "string"
+     },
+     {
+      "name": "enlace_estado",
+      "type": "string"
+     },
+     {
+      "name": "revisado",
+      "type": "string"
+     }
+    ],
+    "primaryKey": "id"
+   }
+  },
+  {
+   "name": "solicitudes",
+   "path": "tramites/solicitudes.csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "organismo",
+      "type": "string"
+     },
+     {
+      "name": "que_se_pide",
+      "type": "string"
+     },
+     {
+      "name": "brecha",
+      "type": "string"
+     },
+     {
+      "name": "fecha_ingreso",
+      "type": "string"
+     },
+     {
+      "name": "folio",
+      "type": "string"
+     },
+     {
+      "name": "vence",
+      "type": "string"
+     },
+     {
+      "name": "prorroga",
+      "type": "string"
+     },
+     {
+      "name": "respuesta_fecha",
+      "type": "string"
+     },
+     {
+      "name": "resultado",
+      "type": "string"
+     },
+     {
+      "name": "enlace_respuesta",
+      "type": "string"
+     }
+    ],
+    "primaryKey": "id",
+    "foreignKeys": [
+     {
+      "fields": "brecha",
+      "reference": {
+       "resource": "brechas",
+       "fields": "id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "obligaciones",
+   "path": "modelo/obligaciones.csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "tramite",
+      "type": "string"
+     },
+     {
+      "name": "quien_ordena",
+      "type": "string"
+     },
+     {
+      "name": "que_debe_hacer_la_empresa",
+      "type": "string"
+     },
+     {
+      "name": "plazo",
+      "type": "string"
+     },
+     {
+      "name": "vence",
+      "type": "string"
+     },
+     {
+      "name": "calculo_propio",
+      "type": "string"
+     },
+     {
+      "name": "cumplimiento",
+      "type": "string"
+     },
+     {
+      "name": "enlace",
+      "type": "string"
+     },
+     {
+      "name": "revisado",
+      "type": "string"
+     }
+    ],
+    "primaryKey": "id",
+    "foreignKeys": [
+     {
+      "fields": "tramite",
+      "reference": {
+       "resource": "tramites",
+       "fields": "id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "usos",
+   "path": "modelo/usos.csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "quien",
+      "type": "string"
+     },
+     {
+      "name": "que_necesita_decidir_o_hacer",
+      "type": "string"
+     },
+     {
+      "name": "pregunta",
+      "type": "string"
+     },
+     {
+      "name": "tablas",
+      "type": "string"
+     },
+     {
+      "name": "que_puede_aportar",
+      "type": "string"
+     },
+     {
+      "name": "validado",
+      "type": "string"
+     }
+    ],
+    "primaryKey": "id"
+   }
+  }
+ ]
+}

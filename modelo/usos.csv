@@ -1,0 +1,10 @@
+id,quien,que_necesita_decidir_o_hacer,pregunta,tablas,que_puede_aportar,validado
+U-01,Equipos jurídicos y ONG,Fundar una acción o hacerse parte,¿Qué documento prueba cada hecho y qué plazo corre?,tramites; bitacora; expedientes-sma,Resoluciones y escritos que no están a la vista,No
+U-02,Agricultores y regantes,Pedir compensación y decidir si regar,¿Qué se midió cerca de mi canal y qué ayuda existe?,obligaciones; fuentes; brechas,Fechas de riego y pérdidas,No
+U-03,Comités de agua rural,Resguardar su pozo,¿Mi pozo está en el monitoreo y cuándo hay resultados?,obligaciones; fuentes,Resultados propios,No
+U-04,Municipios,Informar a vecinos y coordinar acciones legales,¿Qué está vigente hoy en mi comuna?,tramites; obligaciones,Oficios y muestreos municipales,No
+U-05,Congreso,Fiscalizar y legislar,¿Qué falta por responder y qué organismo debe hacerlo?,brechas; congreso; tramites,Respuestas a oficios,No
+U-06,Periodistas,Verificar y seguir el caso,¿Qué cambió esta semana y dónde está el documento?,bitacora; fuentes,Documentos obtenidos,No
+U-07,Universidades y laboratorios,Diseñar muestreos comparables,"¿Qué se mide, dónde y qué falta medir?",fuentes; obligaciones; brechas,Mediciones con método,No
+U-08,Organismos del Estado,Coordinar y responder una sola vez,¿Qué información se está pidiendo?,brechas; solicitudes,Datos abiertos,No
+U-09,Empresas del rubro y del agua,Prevenir y cumplir,¿Qué exigencias surgieron de este caso?,obligaciones; congreso,Datos operacionales y de monitoreo,No
