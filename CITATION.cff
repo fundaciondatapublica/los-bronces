@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Si usas estos datos, cítalos así."
 type: dataset
-title: "Mapocho: qué pasó y con qué datos se decidió. Línea de tiempo y catálogo de fuentes"
+title: "Los Bronces en el Mapocho: qué pasó y con qué datos se decidió. Línea de tiempo y catálogo de fuentes"
 version: "1.0.0"
 date-released: 2026-12-29
 license: CC-BY-SA-4.0
@@ -20,6 +20,7 @@ authors:
 keywords:
   - "río Mapocho"
   - "Los Bronces"
+  - "Anglo American"
   - "calidad del agua"
   - "transparencia"
   - "datos abiertos"

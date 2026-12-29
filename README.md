@@ -1,4 +1,6 @@
-# Los Bronces: catálogo de fuentes
+# Los Bronces en el Mapocho: qué pasó y con qué datos se decidió
+
+Línea de tiempo y catálogo de fuentes. Página: [fundaciondatapublica.org/mapocho](https://fundaciondatapublica.org/mapocho/).
 
 > **Borrador en revisión.** Lo publica la Fundación Data Pública para que se pueda revisar y corregir mientras se construye.
 
@@ -8,6 +10,7 @@ Reunimos la información disponible sobre los vertimientos de la faena Los Bronc
 
 | Archivo | Contenido |
 |---|---|
+| [linea-de-tiempo/](linea-de-tiempo/README.md) | Los hechos día por día, cada uno con su fuente |
 | [catalogo/fuentes.csv](catalogo/fuentes.csv) | Las fuentes, con tema, institución, fecha, enlace y estado |
 | [catalogo/expedientes-sma.csv](catalogo/expedientes-sma.csv) | Cada documento de cinco expedientes de la Superintendencia del Medio Ambiente (SMA), con enlace de descarga |
 | [tramites/](tramites/README.md) | Cómo avanza cada investigación, sanción y causa, con sus próximas fechas |
