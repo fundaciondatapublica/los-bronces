@@ -458,6 +458,203 @@
     ],
     "primaryKey": "id"
    }
+  },
+  {
+   "name": "decisiones",
+   "path": "linea-de-tiempo/decisiones.csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "fecha",
+      "type": "string"
+     },
+     {
+      "name": "decision",
+      "type": "string"
+     },
+     {
+      "name": "organismo",
+      "type": "string"
+     },
+     {
+      "name": "datos_que_cita",
+      "type": "string"
+     },
+     {
+      "name": "datos_publicados",
+      "type": "string"
+     },
+     {
+      "name": "enlace",
+      "type": "string"
+     },
+     {
+      "name": "respaldo",
+      "type": "string"
+     },
+     {
+      "name": "tramite",
+      "type": "string"
+     },
+     {
+      "name": "cotejado",
+      "type": "string"
+     }
+    ],
+    "primaryKey": "id",
+    "foreignKeys": [
+     {
+      "fields": "tramite",
+      "reference": {
+       "resource": "tramites",
+       "fields": "id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "hitos",
+   "path": "linea-de-tiempo/hitos.csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "fecha",
+      "type": "string"
+     },
+     {
+      "name": "fecha_detalle",
+      "type": "string"
+     },
+     {
+      "name": "que_paso",
+      "type": "string"
+     },
+     {
+      "name": "cifra",
+      "type": "string"
+     },
+     {
+      "name": "quien_lo_afirma",
+      "type": "string"
+     },
+     {
+      "name": "enlaces",
+      "type": "string"
+     },
+     {
+      "name": "respaldo",
+      "type": "string"
+     },
+     {
+      "name": "cotejado",
+      "type": "string"
+     }
+    ],
+    "primaryKey": "id"
+   }
+  },
+  {
+   "name": "pedidos",
+   "path": "linea-de-tiempo/pedidos.csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "fecha",
+      "type": "string"
+     },
+     {
+      "name": "fecha_aproximada",
+      "type": "string"
+     },
+     {
+      "name": "quien_pide",
+      "type": "string"
+     },
+     {
+      "name": "a_quien",
+      "type": "string"
+     },
+     {
+      "name": "que_pide",
+      "type": "string"
+     },
+     {
+      "name": "via",
+      "type": "string"
+     },
+     {
+      "name": "respuesta",
+      "type": "string"
+     },
+     {
+      "name": "enlace",
+      "type": "string"
+     },
+     {
+      "name": "respaldo",
+      "type": "string"
+     },
+     {
+      "name": "cotejado",
+      "type": "string"
+     }
+    ],
+    "primaryKey": "id"
+   }
+  },
+  {
+   "name": "dichos",
+   "path": "linea-de-tiempo/dichos.csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "name": "fecha",
+      "type": "string"
+     },
+     {
+      "name": "fecha_aproximada",
+      "type": "string"
+     },
+     {
+      "name": "quien",
+      "type": "string"
+     },
+     {
+      "name": "cita",
+      "type": "string"
+     },
+     {
+      "name": "medio",
+      "type": "string"
+     },
+     {
+      "name": "enlace",
+      "type": "string"
+     },
+     {
+      "name": "cotejado",
+      "type": "string"
+     }
+    ],
+    "primaryKey": "id"
+   }
   }
  ]
 }
