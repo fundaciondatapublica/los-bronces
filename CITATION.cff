@@ -8,6 +8,8 @@ license: CC-BY-SA-4.0
 url: "https://fundaciondatapublica.org/mapocho/"
 repository-code: "https://github.com/fundaciondatapublica/los-bronces"
 authors:
+  - name: "Fundación Data Pública"
+    website: "https://fundaciondatapublica.org/"
   - family-names: "Berger"
     given-names: "Juan José"
     affiliation: "Fundación Data Pública"
