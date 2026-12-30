@@ -1,5 +1,11 @@
 # Cambios
 
+## Fuentes de origen, 30-12-2026
+
+- L-007, L-033 y L-062 pasan de prensa a una fuente oficial. L-090 y L-091, al reporte que la empresa entregó a la SMA.
+- L-090: se suma el manganeso total de la muestra, 95,25 mg/L. Antes solo aparecía el disuelto, 32,85.
+- L-062: cambia el detalle para que diga lo que dice la resolución 3562. L-091: se retira un cálculo de volumen hecho por la prensa.
+
 ## Línea de tiempo, 30-12-2026
 
 - L-073: la fuente pasa de prensa a la nota oficial del INDH. La fecha es el 23 de diciembre, día del envío según [otra nota del Instituto](https://www.indh.cl/indh-valparaiso-oficio-calidad-agua-y-medidas/); antes decíamos 24.
