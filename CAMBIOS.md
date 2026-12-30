@@ -1,5 +1,9 @@
 # Cambios
 
+## Línea de tiempo, 30-12-2026
+
+- L-073: la fuente pasa de prensa a la nota oficial del INDH. La fecha es el 23 de diciembre, día del envío según [otra nota del Instituto](https://www.indh.cl/indh-valparaiso-oficio-calidad-agua-y-medidas/); antes decíamos 24.
+
 ## Decreto de alerta sanitaria, 30-12-2026
 
 - Gracias a un aporte recibido por correo, se suma el decreto supremo 100 (LB-067) y se cierra B-05.
