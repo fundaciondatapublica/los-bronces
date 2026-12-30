@@ -25,7 +25,7 @@
      {
       "name": "tipo",
       "type": "string",
-      "description": "Oficial, empresa, prensa o iniciativa independiente"
+      "description": "Oficial, empresa, prensa, iniciativa independiente o estudio encargado. En este último, la nota dice quién lo encargó, quién lo hizo y quién lo cuestiona"
      },
      {
       "name": "institucion",
@@ -597,6 +597,21 @@
       "name": "fecha_de_la_nota",
       "type": "string",
       "description": "«Sí» si la fecha es la de publicación y no la del hecho"
+     },
+     {
+      "name": "fecha_prensa",
+      "type": "date",
+      "description": "Día en que se publicó la nota de prensa enlazada. Vacío si la fuente no es prensa"
+     },
+     {
+      "name": "comuna",
+      "type": "string",
+      "description": "Comuna donde ocurrió el hecho, o la del municipio que actuó. Varias se separan con punto y coma. Vacía si no corresponde a una comuna o no lo sabemos"
+     },
+     {
+      "name": "institucion",
+      "type": "string",
+      "description": "Organismo, empresa o entidad que actuó, habló, midió o informó. Varias se separan con punto y coma"
      }
     ],
     "primaryKey": "id"

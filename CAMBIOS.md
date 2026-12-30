@@ -1,5 +1,11 @@
 # Cambios
 
+## Columnas nuevas y estudios encargados, 30-12-2026
+
+- `linea.csv` suma tres columnas al final, sin cambiar las anteriores: `fecha_prensa` (día de la nota enlazada), `comuna` e `institucion`. Con `fecha`, cada hecho distingue cuándo ocurrió y cuándo salió en prensa.
+- `comuna` está en 28 hechos: dónde ocurrió, o la del municipio que actuó. El resto queda vacío porque no corresponde a una comuna o no la sabemos.
+- `fuentes.csv` suma el tipo «Estudio encargado», para informes técnicos que una institución pide a otra. La nota dice quién lo encargó, quién lo hizo y quién lo cuestiona. LB-065 pasa de «Oficial» a este tipo.
+
 ## Fechas de los hechos con prensa, 30-12-2026
 
 Revisamos los 53 hechos que citan prensa para separar el día del hecho del día de la nota.

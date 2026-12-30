@@ -10,7 +10,7 @@ Qué guarda cada columna. Los archivos son CSV en UTF-8, separados por comas, co
 |---|---|
 | `id` | Identificador permanente (LB-001). No se reutiliza |
 | `tema` | Causa, agua, salud, ecosistemas, economía y comunidades, o antecedentes |
-| `tipo` | Oficial, empresa, prensa o iniciativa independiente |
+| `tipo` | Oficial, empresa, prensa, iniciativa independiente o estudio encargado. En este último, la nota dice quién lo encargó, quién lo hizo y quién lo cuestiona |
 | `institucion` | Quién publica el documento |
 | `titulo` | De qué trata, en palabras de la fundación. No siempre es el título original |
 | `fecha` | La del documento. Vacía si no aparece o no la confirmamos |
@@ -165,6 +165,9 @@ Todavía sin filas.
 | `enlace` | Dirección de la fuente |
 | `respaldo` | Oficial, de prensa o de la empresa |
 | `fecha_de_la_nota` | «Sí» si la fecha es la de publicación y no la del hecho |
+| `fecha_prensa` | Día en que se publicó la nota de prensa enlazada. Vacío si la fuente no es prensa |
+| `comuna` | Comuna donde ocurrió el hecho, o la del municipio que actuó. Varias se separan con punto y coma. Vacía si no corresponde a una comuna o no lo sabemos |
+| `institucion` | Organismo, empresa o entidad que actuó, habló, midió o informó. Varias se separan con punto y coma |
 
 ## [datos/manganeso-los-almendros.csv](datos/manganeso-los-almendros.csv)
 
