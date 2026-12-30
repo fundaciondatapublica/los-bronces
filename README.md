@@ -16,13 +16,35 @@ Reunimos la información disponible sobre los vertimientos de la faena Los Bronc
 | [tramites/](tramites/README.md) | Cómo avanza cada investigación, sanción y causa, con sus próximas fechas |
 | [modelo/](modelo/README.md) | Cómo se conectan los datos y a quién le sirven |
 | [catalogo/brechas.md](catalogo/brechas.md) | Lo que no encontramos o no pudimos confirmar |
-| [datos/manganeso-los-almendros.csv](datos/manganeso-los-almendros.csv) | Manganeso en el Mapocho, en Los Almendros, desde 1995: 83 muestras |
+| [datos/manganeso-los-almendros.csv](datos/manganeso-los-almendros.csv) | Manganeso en el Mapocho, en Los Almendros, desde 1995 |
 | [DICCIONARIO.md](DICCIONARIO.md) | Qué significa cada columna |
 | [METODO.md](METODO.md) | Cómo se construyó y cuáles son sus límites |
 
 ## Cómo leerlo
 
 Un enlace comprobado significa que la página respondió en la fecha indicada. No significa que la fundación confirme lo que dice el documento. Los cargos, querellas y demandas son procedimientos en curso, no condenas.
+
+## Qué aporta y qué no
+
+Instituciones, vecinas, vecinos e investigadores están reuniendo información sobre el Mapocho. Cada registro atiende una necesidad distinta. Este sigue una pregunta: **qué se decidió, con qué datos y qué falta por publicar.**
+
+| Si necesitas | Dónde ir |
+|---|---|
+| El estado del agua de hoy y las recomendaciones oficiales | [Reporte Mapocho](https://www.gob.cl/reportemapocho/), del Gobierno |
+| Los documentos de la fiscalización | [Expediente de la SMA](https://snifa.sma.gob.cl/Sancionatorio/Ficha/4797) |
+| Reportar lo que viste, o ver el mapa de reportes | [Observatorio Ciudadano Río Mapocho](https://ocdmapocho.cl/) |
+| La historia de la mina, con mapa y mediciones | [Expediente Los Bronces](https://losbronces.sebastianaraos.dev/), de Sebastián Araos |
+
+Son iniciativas independientes de la fundación, y enlazarlas no significa que trabajen con nosotros. Si llevas otro registro, cuéntanos y lo sumamos a las fuentes.
+
+## Cómo se mantiene al día
+
+1. Cada mañana, GitHub revisa los expedientes de la SMA, los proyectos de ley en la Cámara y las muestras de manganeso.
+2. Si encuentra algo, abre un aviso llamado [«Novedades por revisar»](https://github.com/fundaciondatapublica/los-bronces/issues). El aviso no cambia ningún dato.
+3. Una persona lee la fuente y decide si se agrega.
+4. Cuando el cambio queda en la rama principal, la página se actualiza sola, por lo general en menos de una hora.
+
+La prensa, el Senado, la DGA, la Contraloría y los tribunales se revisan a mano.
 
 ## Trabaja con estos datos
 

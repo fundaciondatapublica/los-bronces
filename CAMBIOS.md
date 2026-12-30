@@ -1,5 +1,10 @@
 # Cambios
 
+## Herramientas, 30-12-2026
+
+- Se activa la revisión diaria, que avisa de novedades y no cambia los datos por su cuenta.
+- El README explica qué aporta este repositorio junto a otras iniciativas y cómo se mantiene al día.
+
 ## 1.0.2, 30-12-2026
 
 - L-005: precisa que la SMA describe descargas de solución ácida y neutralizada, no solo neutralizada.

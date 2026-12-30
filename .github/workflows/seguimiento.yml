@@ -1,0 +1,48 @@
+name: Revisión diaria
+on:
+  schedule:
+    - cron: "17 12 * * *"   # todos los días, cerca de las 9 en Chile en verano y las 8 en invierno
+  workflow_dispatch:
+permissions:
+  contents: write   # solo para dejar la propuesta de manganeso en una rama aparte
+  issues: write
+concurrency: seguimiento
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar las tablas
+        run: python3 herramientas/validar.py
+      - name: Buscar novedades
+        run: python3 herramientas/avisar.py "$RUNNER_TEMP/aviso.md"
+      - name: Proponer las muestras nuevas de manganeso
+        run: |
+          git diff --quiet -- datos && exit 0
+          python3 herramientas/validar.py
+          rama=propuesta-manganeso
+          if git fetch origin "$rama" 2>/dev/null && git diff --quiet FETCH_HEAD -- datos; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$rama"
+          git commit -m "Propuesta: muestras de manganeso publicadas por el Ministerio de Salud" -- datos
+          git push --force origin "$rama"
+      - name: Abrir, actualizar o cerrar el aviso
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          titulo="Novedades por revisar"
+          aviso="$RUNNER_TEMP/aviso.md"
+          n=$(gh issue list --state open --author "app/github-actions" --json number,title --jq "[.[]|select(.title==\"$titulo\")][0].number // empty")
+          if [ ! -f "$aviso" ]; then
+            [ -z "$n" ] || gh issue close "$n" --comment "No queda nada pendiente."
+          elif [ -z "$n" ]; then
+            gh issue create --title "$titulo" --body-file "$aviso"
+          else
+            antes=$(gh issue view "$n" --json body --jq .body | grep -o 'marca:[0-9a-f]*' || true)
+            if [ "$antes" != "$(grep -o 'marca:[0-9a-f]*' "$aviso")" ]; then
+              gh issue edit "$n" --body-file "$aviso"
+              gh issue comment "$n" --body "Cambió la lista de novedades. Está al día en el texto de arriba."
+            fi
+          fi
