@@ -34,7 +34,7 @@ jobs:
         run: |
           titulo="Novedades por revisar"
           aviso="$RUNNER_TEMP/aviso.md"
-          n=$(gh issue list --state open --author "app/github-actions" --json number,title --jq "[.[]|select(.title==\"$titulo\")][0].number // empty")
+          n=$(gh issue list --state open --limit 200 --json number,title,author --jq "[.[]|select(.title==\"$titulo\" and .author.login==\"app/github-actions\")][0].number // empty")
           if [ ! -f "$aviso" ]; then
             [ -z "$n" ] || gh issue close "$n" --comment "No queda nada pendiente."
           elif [ -z "$n" ]; then
