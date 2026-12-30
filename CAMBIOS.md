@@ -1,5 +1,9 @@
 # Cambios
 
+## Fecha de L-067, 30-12-2026
+
+- L-067: la Cámara votó el 22 de diciembre (resolución 317, sesión 110ª), no el 23, que es la fecha de la nota de prensa.
+
 ## Fuentes de origen, 30-12-2026
 
 - L-007, L-033 y L-062 pasan de prensa a una fuente oficial. L-090 y L-091, al reporte que la empresa entregó a la SMA.
