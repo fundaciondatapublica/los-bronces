@@ -1,6 +1,6 @@
 # Cambios
 
-## 1.0.2, sin publicar
+## 1.0.2, 30-12-2026
 
 - L-005: precisa que la SMA describe descargas de solución ácida y neutralizada, no solo neutralizada.
 - L-081: suma los 17 derrames que cuenta la resolución de la SMA.
