@@ -4,6 +4,7 @@
 
 - Gracias a un aporte recibido por correo, se suma el decreto supremo 100 (LB-067) y se cierra B-05.
 - Corrección en L-035: el decreto es del 19 de diciembre y se publicó el 22. Antes decíamos que tenía fecha del 22.
+- Se revisan otra vez siete faltantes (B-04, B-10, B-11, B-12, B-15, B-18 y B-19) y las ediciones del Diario Oficial del 19 al 30 de diciembre. No encontramos esos documentos.
 
 ## Expedientes de la SMA, 30-12-2026
 
