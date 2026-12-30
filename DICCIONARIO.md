@@ -151,7 +151,7 @@ Todavía sin filas.
 
 ## [linea-de-tiempo/linea.csv](linea-de-tiempo/linea.csv)
 
-95 filas.
+100 filas.
 
 | Columna | Qué guarda |
 |---|---|
@@ -179,3 +179,20 @@ Todavía sin filas.
 | `estado` | Si el laboratorio pudo cuantificarlo |
 | `limite_cuantificacion_mg_l` | Mínimo que el laboratorio puede cuantificar |
 | `norma_riego_mg_l` | Norma de riego: 0,2 |
+
+## [datos/manganeso-informes-dga.csv](datos/manganeso-informes-dga.csv)
+
+136 filas.
+
+| Columna | Qué guarda |
+|---|---|
+| `muestra` | Informe y número del punto |
+| `informe` | Número del informe de ensayo |
+| `emitido` | Fecha de emisión del informe |
+| `fecha` | Día de la muestra |
+| `hora` | Hora de la muestra |
+| `punto` | Lugar, como lo nombra el informe |
+| `manganeso_total_mg_l` | Manganeso total, en miligramos por litro. «<» indica bajo el límite de detección |
+| `manganeso_disuelto_mg_l` | Manganeso disuelto, en miligramos por litro. «<» indica bajo el límite de detección |
+| `analisis_pendientes` | Análisis que el informe marca como pendientes o en proceso |
+| `enlace` | Informe en PDF |

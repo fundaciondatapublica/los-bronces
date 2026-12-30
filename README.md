@@ -17,6 +17,7 @@ Reunimos la información disponible sobre los vertimientos de la faena Los Bronc
 | [modelo/](modelo/README.md) | Cómo se conectan los datos y a quién le sirven |
 | [catalogo/brechas.md](catalogo/brechas.md) | Lo que no encontramos o no pudimos confirmar |
 | [datos/manganeso-los-almendros.csv](datos/manganeso-los-almendros.csv) | Manganeso en el Mapocho, en Los Almendros, desde 1995 |
+| [datos/manganeso-informes-dga.csv](datos/manganeso-informes-dga.csv) | Manganeso en cada punto que midió la DGA, desde la faena hasta la costa, y qué análisis siguen pendientes |
 | [DICCIONARIO.md](DICCIONARIO.md) | Qué significa cada columna |
 | [METODO.md](METODO.md) | Cómo se construyó y cuáles son sus límites |
 

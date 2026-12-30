@@ -7,7 +7,7 @@ Al 29 de diciembre de 2026. «No lo encontramos» quiere decir eso: puede existi
 ## Agua
 
 - **Serie diaria de manganeso en la captación San Enrique.** El Reporte Mapocho la muestra en un gráfico, con datos de Aguas Andinas. No encontramos cómo descargarla ahí.
-- **Análisis pendientes de la DGA.** Los informes 428/26, 429/26, 431/26 y 433/26 tienen análisis marcados como pendientes.
+- **Análisis pendientes de la DGA.** Los informes están publicados en el [visor de la DGA](https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/). Al 30 de diciembre, nueve todavía marcan resultados sin terminar: 407/26, 428/26, 429/26, 430/26, 431/26, 432/26, 433/26, 439/26 y 440/26. Según el informe, faltan arsénico, selenio, cloruro o sulfato. El detalle por muestra está en [manganeso-informes-dga.csv](../datos/manganeso-informes-dga.csv).
 - **Aguas subterráneas.** No encontramos un informe dedicado a los efectos en pozos y napas. La Resolución 3562 de la SMA ordenó a la empresa medir pozos y entregar un estudio hidrogeológico el 4 de enero de 2027.
 
 ## Salud

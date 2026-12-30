@@ -645,6 +645,65 @@
     ],
     "primaryKey": "muestra"
    }
+  },
+  {
+   "name": "manganeso-informes-dga",
+   "path": "datos/manganeso-informes-dga.csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "muestra",
+      "type": "string",
+      "description": "Informe y número del punto"
+     },
+     {
+      "name": "informe",
+      "type": "string",
+      "description": "Número del informe de ensayo"
+     },
+     {
+      "name": "emitido",
+      "type": "string",
+      "description": "Fecha de emisión del informe"
+     },
+     {
+      "name": "fecha",
+      "type": "string",
+      "description": "Día de la muestra"
+     },
+     {
+      "name": "hora",
+      "type": "string",
+      "description": "Hora de la muestra"
+     },
+     {
+      "name": "punto",
+      "type": "string",
+      "description": "Lugar, como lo nombra el informe"
+     },
+     {
+      "name": "manganeso_total_mg_l",
+      "type": "string",
+      "description": "Manganeso total, en miligramos por litro. «<» indica bajo el límite de detección"
+     },
+     {
+      "name": "manganeso_disuelto_mg_l",
+      "type": "string",
+      "description": "Manganeso disuelto, en miligramos por litro. «<» indica bajo el límite de detección"
+     },
+     {
+      "name": "analisis_pendientes",
+      "type": "string",
+      "description": "Análisis que el informe marca como pendientes o en proceso"
+     },
+     {
+      "name": "enlace",
+      "type": "string",
+      "description": "Informe en PDF"
+     }
+    ],
+    "primaryKey": "muestra"
+   }
   }
  ],
  "version": "1.0.2"

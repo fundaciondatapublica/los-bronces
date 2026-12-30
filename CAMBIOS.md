@@ -1,5 +1,13 @@
 # Cambios
 
+## Informes de la DGA, 30-12-2026
+
+- Gracias a un aporte ciudadano, se revisaron de nuevo los informes del Laboratorio Ambiental de la DGA. Ya son 41.
+- Nueva tabla con el manganeso de las 136 muestras, en `datos/manganeso-informes-dga.csv`. Antes solo estaba la serie de Los Almendros.
+- Se suman L-096 a L-100, con las mediciones junto a la faena.
+- B-02: los informes están publicados. Se corrige la lista de los que tienen resultados pendientes: son nueve, no cuatro.
+- La revisión diaria ahora también vigila estos informes.
+
 ## Línea de tiempo, 30-12-2026
 
 - Se suman seis hechos, L-090 a L-095: muestra de manganeso disuelto del 20 de diciembre, escurrimiento informado el 27, solicitud de más plazo de la empresa, rechazo del Gobierno al Estado de Catástrofe y dichos del gobernador y del ministro de Minería. Cinco tienen respaldo de prensa y uno, oficial.
