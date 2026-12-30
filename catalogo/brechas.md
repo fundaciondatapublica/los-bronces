@@ -13,7 +13,7 @@ Al 29 de diciembre de 2026. «No lo encontramos» quiere decir eso: puede existi
 ## Salud
 
 - **Informe de calidad del agua potable del Minsal.** El Reporte Mapocho lo enlaza, pero la página respondió con error 404. La vigilancia del Ministerio sí trae resultados sueltos de agua potable de la SEREMI (LB-022).
-- **Decreto de alerta sanitaria.** El anuncio es del 19 de diciembre y el decreto supremo 100, del 22, según la Resolución 2.469 de la DGA (LB-063). No encontramos el texto. El Diario Oficial bloquea parte de las consultas automáticas: conviene buscarlo a mano.
+- **Decreto de alerta sanitaria: encontrado.** Es el decreto supremo 100, del 19 de diciembre, publicado el 22 en el Diario Oficial (LB-067). Rige 45 días desde su publicación.
 - **Búsqueda activa de casos.** El Gobierno informa que no hay casos reportados. No encontramos el método ni los datos.
 
 ## Ecosistemas

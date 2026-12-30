@@ -1,5 +1,10 @@
 # Cambios
 
+## Decreto de alerta sanitaria, 30-12-2026
+
+- Gracias a un aporte recibido por correo, se suma el decreto supremo 100 (LB-067) y se cierra B-05.
+- Corrección en L-035: el decreto es del 19 de diciembre y se publicó el 22. Antes decíamos que tenía fecha del 22.
+
 ## Expedientes de la SMA, 30-12-2026
 
 - Expediente MP-018-2026: se suma el documento 14, carta de la empresa del 29 de diciembre con su reporte diario. El archivo publicado trae la carta, sin los anexos que menciona.

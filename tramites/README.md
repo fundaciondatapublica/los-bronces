@@ -1,6 +1,6 @@
 # Cómo avanza cada trámite
 
-**Última revisión:** 29-12-2026. Son procedimientos en curso: ninguno es una condena.
+**Última revisión:** 30-12-2026. Son procedimientos en curso: ninguno es una condena.
 
 ## Fechas y plazos
 
@@ -36,7 +36,7 @@
 | T-08 | [Clausura temporal de la función productiva](https://www.sernageomin.cl/sernageomin-dispone-clausura-temporal-de-la-funcion-productiva-de-los-bronces-tras-incumplimientos-de-anglo-american/) | Sernageomin | Vigente | 24-12-2026: Sernageomin informa la medida por incumplimiento de exigencias | Oficial |
 | T-09 | [Investigación especial sobre la fiscalización del Estado](https://www.meganoticias.cl/nacional/539201-contraloria-investiga-fiscalizacion-descargas-mina-los-bronces-rio-mapocho-21-12-2026.html) | Contraloría | En curso | 21-12-2026: Informa al Congreso que revisará también una alerta de mayo de 2025 | Prensa |
 | T-10 | [Comisión especial investigadora](https://www.latercera.com/politica/noticia/cuestionario-al-presidente-kast-y-acusacion-a-ministros-de-mentir-los-episodios-que-han-tensionado-la-cei-por-los-bronces/) | Cámara de Diputadas y Diputados | Sesionando | 29-12-2026: Segunda sesión, con el superintendente del Medio Ambiente | Prensa |
-| T-11 | [Alerta sanitaria en la Región Metropolitana](https://dga.mop.gob.cl/uploads/sites/13/2026/12/Copia-de-res-ex-2469.pdf) | Minsal | Decretada; falta el texto | 22-12-2026: Decreto supremo 100 de Salud, citado por la Resolución 2.469 de la DGA | Oficial |
+| T-11 | [Alerta sanitaria en la Región Metropolitana](https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/22/44630-B/01/2924448.pdf) | Minsal | Vigente | 22-12-2026: Se publica el decreto supremo 100, del 19 de diciembre. Rige 45 días desde su publicación | Oficial |
 | T-12 | [Sumarios sanitarios](https://www.gob.cl/reportemapocho/) | SEREMI de Salud Metropolitana | En curso | 29-12-2026: El Reporte Mapocho informa tres sumarios | Oficial |
 | T-13 | [Emergencia agrícola](https://radiolasenal.cl/gobierno-decreto-emergencia-agricola-en-la-region-metropolitana-por-contaminacion-del-rio-mapocho/) | Ministerio de Agricultura | Decretada, según la prensa | 20-12-2026: Alcanza a la Región Metropolitana | Prensa |
 | T-14 | [Sanción anterior: drenajes ácidos del depósito Donoso y otros cargos (D-305-2024)](https://snifa.sma.gob.cl/Sancionatorio/Ficha/3981) | SMA | En curso | 18-12-2026: La empresa presenta un programa de cumplimiento refundido | Oficial |
