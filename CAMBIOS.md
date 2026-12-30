@@ -1,5 +1,9 @@
 # Cambios
 
+## Datos, 30-12-2026
+
+- Expediente D-310-2026: se suma el documento 17, copia de la resolución 3562 que renueva la paralización. El hecho ya estaba en L-081.
+
 ## Herramientas, 30-12-2026
 
 - Se activa la revisión diaria, que avisa de novedades y no cambia los datos por su cuenta.
