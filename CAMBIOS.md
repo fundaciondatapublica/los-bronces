@@ -1,5 +1,16 @@
 # Cambios
 
+## Fechas de los hechos con prensa, 30-12-2026
+
+Revisamos los 53 hechos que citan prensa para separar el día del hecho del día de la nota.
+
+- Cambian de día: L-022 (del 12 al 11 de diciembre), L-054 (del 21 al 20), L-072 (del 24 al 23) y L-079 (del 26 al 23). También cambia su enlace, para que muestre la fecha.
+- L-013, L-021, L-061, L-066, L-084, L-088 y L-093: la fecha es la del hecho; se quita el aviso «fecha de la nota».
+- L-057: la fecha es la de la nota; no sabemos qué día murieron los animales.
+- L-001: se aclara que el 20 de mayo de 2025 es el día en que la DGA recibió la denuncia. Cambia su enlace.
+- L-067: cambia el enlace por uno que indica el día de la votación.
+- Dieciséis hechos siguen con la fecha de la nota, porque la prensa no precisa el día.
+
 ## Fecha de L-067, 30-12-2026
 
 - L-067: la Cámara votó el 22 de diciembre (resolución 317, sesión 110ª), no el 23, que es la fecha de la nota de prensa.
