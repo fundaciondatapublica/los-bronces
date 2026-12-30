@@ -1,5 +1,14 @@
 # Cambios
 
+## Cada hecho con su fuente y su trámite, 30-12-2026
+
+- `linea.csv` suma las columnas `fuente` (52 hechos) y `tramite` (42 hechos). En los otros 48, la única fuente es la nota de prensa enlazada.
+- Un hecho se une a un trámite solo si es un paso de ese trámite o si sus documentos lo recogen.
+- Se suman al catálogo 15 documentos que la línea ya citaba (LB-068 a LB-082). LB-080, del INDH, no respondió al comprobarlo.
+- Se suman tres trámites: cierre de bocatomas (T-15), querella del Gobierno (T-16) y querella de los municipios (T-17).
+- T-13: la emergencia agrícola se decretó el 19 de diciembre, según el Gobierno. Antes decíamos 20, el día de la nota de prensa.
+- L-070: la querella la ingresó el delegado presidencial metropolitano, según La Tercera.
+
 ## Columnas nuevas y estudios encargados, 30-12-2026
 
 - `linea.csv` suma tres columnas al final, sin cambiar las anteriores: `fecha_prensa` (día de la nota enlazada), `comuna` e `institucion`. Con `fecha`, cada hecho distingue cuándo ocurrió y cuándo salió en prensa.

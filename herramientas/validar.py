@@ -29,5 +29,12 @@ for r in paquete["resources"]:
         for c in ("revisado", "vence", "fecha_proximo", "fecha_ultimo", "ingreso"):
             if x.get(c) and not re.fullmatch(r"\d{4}-\d\d(-\d\d)?", x[c]):
                 errores.append(f"{r['name']}: fecha inválida en {c}: {x[c]}")
+# La línea de tiempo admite varios identificadores por celda, separados con punto y coma.
+for columna, tabla in (("fuente", "fuentes"), ("tramite", "tramites")):
+    destino = {x["id"] for x in tablas[tabla]}
+    for x in tablas["linea"]:
+        for i in filter(None, x[columna].split("; ")):
+            if i not in destino:
+                errores.append(f"linea, {x['id']}: {columna} «{i}» no existe")
 print("\n".join(errores) or f"Modelo válido: {len(tablas)} tablas, {sum(map(len, tablas.values()))} filas")
 sys.exit(bool(errores))

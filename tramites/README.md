@@ -38,8 +38,11 @@
 | T-10 | [Comisión especial investigadora](https://www.latercera.com/politica/noticia/cuestionario-al-presidente-kast-y-acusacion-a-ministros-de-mentir-los-episodios-que-han-tensionado-la-cei-por-los-bronces/) | Cámara de Diputadas y Diputados | Sesionando | 29-12-2026: Segunda sesión, con el superintendente del Medio Ambiente | Prensa |
 | T-11 | [Alerta sanitaria en la Región Metropolitana](https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/22/44630-B/01/2924448.pdf) | Minsal | Vigente | 22-12-2026: Se publica el decreto supremo 100, del 19 de diciembre. Rige 45 días desde su publicación | Oficial |
 | T-12 | [Sumarios sanitarios](https://www.gob.cl/reportemapocho/) | SEREMI de Salud Metropolitana | En curso | 29-12-2026: El Reporte Mapocho informa tres sumarios | Oficial |
-| T-13 | [Emergencia agrícola](https://radiolasenal.cl/gobierno-decreto-emergencia-agricola-en-la-region-metropolitana-por-contaminacion-del-rio-mapocho/) | Ministerio de Agricultura | Decretada, según la prensa | 20-12-2026: Alcanza a la Región Metropolitana | Prensa |
+| T-13 | [Emergencia agrícola](https://www.gob.cl/noticias/actualizacion-los-bronces-autoridades-impulsan-acciones-legales/) | Ministerio de Agricultura | Decretada | 19-12-2026: Alcanza a la Región Metropolitana | Oficial |
 | T-14 | [Sanción anterior: drenajes ácidos del depósito Donoso y otros cargos (D-305-2024)](https://snifa.sma.gob.cl/Sancionatorio/Ficha/3981) | SMA | En curso | 18-12-2026: La empresa presenta un programa de cumplimiento refundido | Oficial |
+| T-15 | [Cierre de bocatomas de riego (resolución 2.425)](https://dga.mop.gob.cl/dga-deja-sin-efecto-orden-de-cierre-de-bocatomas-del-rio-san-francisco-y-de-cauces-canales-o-sistemas-que-reciben-sus-aportes/) | DGA | Terminado | 26-12-2026: La resolución 2.469 deja sin efecto el cierre | Oficial |
+| T-16 | [Querella del Gobierno por Ley de Seguridad del Estado](https://www.gob.cl/noticias/los-bronces-gobierno-presenta-querella-contra-anglo-american-y-o/) | Juzgado sin confirmar | Presentada | 24-12-2026: El Gobierno informa que presentó la querella | Oficial |
+| T-17 | [Querella de Lo Barnechea, Vitacura y Las Condes](https://www.latercera.com/nacional/noticia/lo-barnechea-las-condes-y-vitacura-se-querellan-contra-anglo-american-acusan-a-la-minera-de-presentacion-maliciosa-de-informacion-incompleta/) | 4° Juzgado de Garantía de Santiago | Presentada | 23-12-2026: Los tres municipios ingresan la querella | Prensa |
 
 ## Proyectos de ley
 

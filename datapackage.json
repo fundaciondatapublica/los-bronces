@@ -612,6 +612,16 @@
       "name": "institucion",
       "type": "string",
       "description": "Organismo, empresa o entidad que actuó, habló, midió o informó. Varias se separan con punto y coma"
+     },
+     {
+      "name": "fuente",
+      "type": "string",
+      "description": "Documentos del catálogo (LB) que respaldan el hecho. Varios se separan con punto y coma. Vacía si la única fuente es la nota o página de `enlace`"
+     },
+     {
+      "name": "tramite",
+      "type": "string",
+      "description": "Trámites (T) de los que el hecho es un paso, o cuyos documentos lo recogen. Varios se separan con punto y coma. Vacía si no encontramos ninguno"
      }
     ],
     "primaryKey": "id"
