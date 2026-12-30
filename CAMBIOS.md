@@ -1,5 +1,9 @@
 # Cambios
 
+## Línea de tiempo, 30-12-2026
+
+- Se suman seis hechos, L-090 a L-095: muestra de manganeso disuelto del 20 de diciembre, escurrimiento informado el 27, solicitud de más plazo de la empresa, rechazo del Gobierno al Estado de Catástrofe y dichos del gobernador y del ministro de Minería. Cinco tienen respaldo de prensa y uno, oficial.
+
 ## Datos, 30-12-2026
 
 - Expediente D-310-2026: se suma el documento 17, copia de la resolución 3562 que renueva la paralización. El hecho ya estaba en L-081.
