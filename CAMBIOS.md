@@ -1,5 +1,9 @@
 # Cambios
 
+## Expedientes de la SMA, 30-12-2026
+
+- Expediente MP-018-2026: se suma el documento 14, carta de la empresa del 29 de diciembre con su reporte diario. El archivo publicado trae la carta, sin los anexos que menciona.
+
 ## Lo que falta, 30-12-2026
 
 - Se suman B-15 a B-20: documentos que la línea de tiempo ya decía no haber encontrado y que faltaban en esta lista.
