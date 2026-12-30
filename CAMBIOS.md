@@ -1,5 +1,9 @@
 # Cambios
 
+## Lo que falta, 30-12-2026
+
+- Se suman B-15 a B-20: documentos que la línea de tiempo ya decía no haber encontrado y que faltaban en esta lista.
+
 ## Informes de la DGA, 30-12-2026
 
 - Gracias a un aporte ciudadano, se revisaron de nuevo los informes del Laboratorio Ambiental de la DGA. Ya son 41.

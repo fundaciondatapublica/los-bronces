@@ -36,7 +36,7 @@ Qué guarda cada columna. Los archivos son CSV en UTF-8, separados por comas, co
 
 ## [catalogo/brechas.csv](catalogo/brechas.csv)
 
-14 filas.
+20 filas.
 
 | Columna | Qué guarda |
 |---|---|

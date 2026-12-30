@@ -36,3 +36,12 @@ Al 29 de diciembre de 2026. «No lo encontramos» quiere decir eso: puede existi
 ## Siguiente paso
 
 Cada brecha que siga abierta después de la revisión del equipo se puede convertir en una solicitud de acceso a la información pública.
+
+## Sumado el 30 de diciembre
+
+- **B-15.** Resoluciones sanitarias con que se cerraron y se reabrieron las bocatomas de riego (535, 536, 31005 y 31018). La DGA las resume (LB-062 y LB-063).
+- **B-16.** Resultados de laboratorio de las lechugas y otros vegetales. ACHIPIA los resume (LB-029).
+- **B-17.** Actas e informes del comité de expertos que reunió el Ministerio de Minería.
+- **B-18.** Documento del plan Una Salud Cuenca Mapocho.
+- **B-19.** Respuesta del Tribunal al pedido de más plazo de la empresa.
+- **B-20.** Textos de las querellas del Gobierno y de Lo Barnechea, Vitacura y Las Condes.
